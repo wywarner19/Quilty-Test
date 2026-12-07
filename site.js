@@ -6,6 +6,11 @@
     document.querySelectorAll('.gallery button').forEach(function(x){x.addEventListener('click',function(){im.src=x.dataset.full;im.alt=x.querySelector('img').alt;lb.classList.add('on')})});
     lb.addEventListener('click',function(){lb.classList.remove('on')});
     document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});}
+  var pop=document.getElementById('pop');
+  if(pop){pop.classList.add('on');
+    var close=function(){pop.classList.remove('on')};
+    pop.addEventListener('click',function(e){if(e.target===pop||e.target.hasAttribute('data-close'))close()});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});}
   // email forms (static hosting: opens the visitor's email app)
   var f=document.querySelector('form.f');
   if(f){

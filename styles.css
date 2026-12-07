@@ -142,3 +142,17 @@ form.f select{appearance:auto}
 .notice{border-bottom-color:var(--gold-bright)}
 .frame{border-color:var(--gold-bright)}
 .cta{border-top:6px solid var(--sage)}
+.brand .logo{mix-blend-mode:normal}
+.top nav{flex-wrap:nowrap;white-space:nowrap}.top nav a{white-space:nowrap}
+.top .wrap{flex-wrap:nowrap}
+@media(max-width:1120px){.top nav{gap:6px 13px}.top nav a{font-size:10.5px;letter-spacing:.08em}}
+@media(max-width:1020px){
+ .menu-btn{display:block}.top .wrap{flex-wrap:wrap}.top nav{display:none;width:100%;flex-direction:column;gap:6px;padding-top:10px}.top nav.open{display:flex}
+}
+.pop{position:fixed;inset:0;z-index:100;background:rgba(20,40,55,.62);display:none;align-items:center;justify-content:center;padding:20px}
+.pop.on{display:flex}
+.pop .box{position:relative;background:var(--paper);max-width:520px;width:100%;text-align:center;padding:44px 34px 36px;border-top:8px solid var(--gold-bright);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.pop .eyebrow{color:var(--clay)}
+.pop h2{font-size:clamp(36px,6vw,52px);margin:10px 0 12px}
+.pop p{color:var(--ink-soft);margin:0 0 22px}
+.pop .x{position:absolute;top:8px;right:14px;background:none;border:0;font-size:30px;line-height:1;cursor:pointer;color:var(--ink)}
