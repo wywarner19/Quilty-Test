@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quilty As Charged | Handmade Quilts in Madison, IN</title>
+<meta name="description" content="Family-run longarm quilting and handmade quilted items in Madison, Indiana. Memory quilts, longarm services, and Block of the Month.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+.qac{--ink:#18283e;--ink-soft:#4a5260;--gold:#a8782e;--linen:#f8f4ed;--linen-deep:#ece5d8;--paper:#fffdf8;--clay:#a8553f;
+  font-family:'Karla',system-ui,sans-serif;color:var(--ink);background:var(--linen);line-height:1.6;font-size:18px}
+.qac *{box-sizing:border-box}
+.qac h1,.qac h2,.qac h3{font-family:'Gloock',Georgia,serif;font-weight:400;color:var(--ink);line-height:1.1;margin:0}
+.qac a{text-decoration:none}
+.qac .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.qac .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);font-weight:500}
+.qac .btn{display:inline-block;padding:16px 26px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;border:1px solid var(--ink);border-radius:3px}
+.qac .btn.solid{background:var(--ink);color:#fff}
+.qac .btn.line{background:transparent;color:var(--ink)}
+.qac .btn:hover{opacity:.85}
+/* hero */
+.qac .hero{padding:72px 0 64px}
+.qac .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.qac .hero h1{font-size:clamp(44px,6vw,68px);margin:18px 0 22px}
+.qac .hero p.lead{font-size:19px;color:var(--ink-soft);max-width:30em;margin:0 0 30px}
+.qac .hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+.qac .hero .meta{font-size:14px;color:var(--ink-soft);display:flex;gap:22px;flex-wrap:wrap}
+.qac .frame{position:relative;padding:12px;border:1px solid var(--gold)}
+.qac .frame img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.qac .frame .cap{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--ink-soft);padding-top:12px}
+/* trust strip */
+.qac .strip{background:var(--ink);color:#f6efe2;padding:18px 0}
+.qac .strip .wrap{display:flex;justify-content:space-between;gap:14px 28px;flex-wrap:wrap;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+/* services */
+.qac .services{padding:88px 0}
+.qac .services h2{font-size:clamp(34px,4.5vw,48px);margin:12px 0 16px}
+.qac .services .intro{max-width:36em;color:var(--ink-soft);margin:0 0 48px}
+.qac .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.qac .card{background:var(--paper);border:1px solid rgba(24,40,62,.16);padding:32px 28px;display:flex;flex-direction:column;gap:14px}
+.qac .card .num{font-size:13px;letter-spacing:.18em;color:var(--gold)}
+.qac .card h3{font-size:28px}
+.qac .card p{margin:0;color:var(--ink-soft);flex:1}
+.qac .card .price{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--clay)}
+.qac .card a.more{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--ink);border-bottom:1px solid var(--gold);align-self:flex-start;padding-bottom:3px}
+/* story */
+.qac .story{background:var(--linen-deep);padding:88px 0}
+.qac .story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.qac .story h2{font-size:clamp(34px,4.5vw,48px);margin:12px 0 20px}
+.qac .story p{color:var(--ink-soft);margin:0 0 16px}
+.qac .story .sig{font-family:'Gloock',serif;font-size:22px;color:var(--ink);margin-top:22px}
+.qac .story .role{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft)}
+.qac .story .badge{display:inline-block;margin-top:14px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+/* quote */
+.qac .quote{padding:80px 0;text-align:center}
+.qac .quote blockquote{font-family:'Gloock',serif;font-size:clamp(24px,3.4vw,36px);line-height:1.3;max-width:26em;margin:0 auto 22px}
+.qac .quote .src{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft)}
+/* gallery */
+.qac .gallery{padding:24px 0 88px}
+.qac .gallery .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+.qac .gallery h2{font-size:clamp(34px,4.5vw,48px);margin-top:12px}
+.qac .gallery .head p{color:var(--ink-soft);margin:10px 0 0;max-width:34em}
+.qac .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.qac .grid figure{margin:0}
+.qac .grid img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.qac .grid figcaption{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);padding-top:10px}
+/* contact */
+.qac .contact{background:var(--ink);color:#f6efe2;padding:88px 0;text-align:center}
+.qac .contact .eyebrow{color:#d9c08a}
+.qac .contact h2{color:#fff;font-size:clamp(34px,4.5vw,50px);margin:14px auto 18px;max-width:16em}
+.qac .contact p{max-width:38em;margin:0 auto 16px;color:#d8d3c8}
+.qac .contact .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:30px 0 34px}
+.qac .contact .btn.solid{background:#f6efe2;color:var(--ink);border-color:#f6efe2}
+.qac .contact .btn.line{color:#f6efe2;border-color:#f6efe2}
+.qac .contact .info{display:flex;gap:40px;justify-content:center;flex-wrap:wrap;font-size:15px}
+.qac .contact .info b{display:block;font-size:12px;letter-spacing:.18em;color:#d9c08a;margin-bottom:4px}
+.qac .contact .info a{color:#fff}
+@media(max-width:860px){
+ .qac .hero .wrap,.qac .story .wrap{grid-template-columns:1fr;gap:36px}
+ .qac .cards{grid-template-columns:1fr}
+ .qac .grid{grid-template-columns:repeat(2,1fr)}
+ .qac .hero{padding:44px 0}
+ .qac .services,.qac .story,.qac .contact{padding:60px 0}
+}
+
+html{scroll-behavior:smooth}body{margin:0}
+.qac .top{position:sticky;top:0;z-index:10;background:var(--linen);border-bottom:1px solid rgba(24,40,62,.14)}
+.qac .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.qac .brand{display:flex;gap:12px;align-items:center;color:var(--ink)}
+.qac .brand .mark{background:var(--ink);color:#e8cf94;width:42px;height:42px;display:grid;place-items:center;border-radius:3px}
+.qac .brand b{font-family:'Gloock',serif;font-weight:400;font-size:22px;display:block;line-height:1.1}
+.qac .brand small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft)}
+.qac .top nav{display:flex;gap:22px;flex-wrap:wrap}
+.qac .top nav a{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);font-weight:500}
+.qac .top nav a:hover{color:var(--gold)}
+.qac .foot{background:#101c2d;color:#d8d3c8;padding:44px 0;font-size:14px}
+.qac .foot .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.qac .foot b{color:#fff;font-family:'Gloock',serif;font-weight:400;font-size:20px}
+@media(max-width:860px){.qac .foot .wrap{grid-template-columns:1fr}.qac .top nav{gap:12px 16px}}
+</style></head><body>
+<div class="qac" id="top">
+  <header class="top"><div class="wrap">
+    <a class="brand" href="#top"><span class="mark">&#10022;</span><span><b>Quilty As Charged</b><small>Heritage Quilting Studio</small></span></a>
+    <nav><a href="#gallery">Our Quilts</a><a href="#services">Longarm Services</a><a href="#services">Block of the Month</a><a href="#services">Memorial Keepsakes</a><a href="#story">Our Story</a><a href="#contact">Contact</a></nav>
+  </div></header>
+
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Handmade quilts &#10022; Longarm quilting</div>
+        <h1>Stitching hope<br>and comfort.</h1>
+        <p class="lead">Handmade quilted items made with threads of love, hope, prayer and comfort. From memory quilts to professional longarm finishing, every stitch is made in Madison, Indiana.</p>
+        <div class="ctas">
+          <a class="btn solid" href="#gallery">Explore our quilts &rarr;</a>
+          <a class="btn line" href="#contact">Start a quilt</a>
+        </div>
+        <div class="meta"><span>Jefferson County, Indiana</span><a href="tel:+18126705018" style="color:inherit">(812) 670-5018</a></div>
+      </div>
+      <div class="frame">
+        <img src="images/hero.jpg" alt="A handmade US Navy quilt with white stars and an American flag panel, held up by its recipient">
+        <div class="cap"><span>A US Navy quilt, made to be held, hugged, and passed down.</span><span>REAL QUILTS &#10022; REAL PEOPLE</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Made with care</span><span>Longarm expertise</span><span>Heirloom quality</span><span>Locally owned in Madison, IN</span>
+  </div></div>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="eyebrow">What we make</div>
+      <h2>Three ways to work together</h2>
+      <p class="intro">Whether you have a top that needs finishing, a closet of shirts that tell a story, or you want to learn one block at a time, there is a place for you at the studio.</p>
+      <div class="cards">
+        <div class="card">
+          <div class="num">01 &#10022;</div>
+          <h3>Memorial &amp; Keepsake Items</h3>
+          <p>Treasured clothes turned into keepsakes you can hold, hug, and pass down. T-shirt quilts, memory quilts from clothing, and memory pillows.</p>
+          <div class="price">Lap quilts from $275</div>
+          <a class="more" href="#services">See keepsake options</a>
+        </div>
+        <div class="card">
+          <div class="num">02 &#10022;</div>
+          <h3>Longarm Services</h3>
+          <p>Every quilt is stitched on a professional Handi Quilter longarm with precision stitch regulation, for smooth, consistent tension edge to edge.</p>
+          <div class="price">Edge-to-edge from $0.022 / sq in</div>
+          <a class="more" href="#services">View longarm pricing</a>
+        </div>
+        <div class="card">
+          <div class="num">03 &#10022;</div>
+          <h3>Block of the Month</h3>
+          <p>The Hope &amp; Comfort Sampler: twelve blocks, one a month, each teaching a new skill and finishing as a cozy throw quilt.</p>
+          <div class="price">$34.99 / month, shipping included</div>
+          <a class="more" href="#services">Join the sampler</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap">
+      <div class="frame">
+        <img src="images/family.jpg" alt="Angelia holding her granddaughter in front of a quilt and shelves of fabric">
+        <div class="cap"><span>Starting them small</span><span>3 generations</span></div>
+      </div>
+      <div>
+        <div class="eyebrow">Our studio</div>
+        <h2>Quilts rooted in tradition</h2>
+        <p>Quilty As Charged is a family-focused small business in Madison, Indiana, built on hope, comfort, and traditions passed from one generation to the next.</p>
+        <p>My granddaughter is already learning that every quilt begins with fabric, patience, and lots of love. That is the heart behind Quilty As Charged: handmade quilted items created to bring hope and comfort to the people who receive them.</p>
+        <p><em>Stitching hope and comfort, one generation at a time.</em></p>
+        <div class="sig">Angelia Upchurch</div>
+        <div class="role">Owner &amp; Quilter</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote">
+    <div class="wrap">
+      <blockquote>&ldquo;Treasured clothes turned into keepsakes you can hold, hug, and pass down. A comforting way to keep a loved one close.&rdquo;</blockquote>
+      <div class="src">Memorial &amp; Keepsake Items &#10022; In the studio, Jefferson County, Indiana</div>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <div class="eyebrow">From the studio</div>
+          <h2>Real quilts, made for real people</h2>
+          <p>Every quilt leaves here with a story attached.</p>
+        </div>
+        <a class="btn line" href="#gallery">Full gallery</a>
+      </div>
+      <div class="grid">
+        <figure><img loading="lazy" src="https://assets.macaly-user-data.dev/bf0d44klv6yvg8q5p49n750r/jnqttk7ll5mtpqml1iurrffc/kpqVstmGy2EsiZa3p_cEg/starwars-5uHvafeN.jpg" alt="Handmade Star Wars themed patchwork quilt with colorful character and logo fabric blocks"><figcaption>Star Wars patchwork</figcaption></figure>
+        <figure><img loading="lazy" src="https://assets.macaly-user-data.dev/bf0d44klv6yvg8q5p49n750r/jnqttk7ll5mtpqml1iurrffc/P_LiZDDnmOKDsA43mEIbC/starpurple-Amuo5bbX.jpg" alt="Handmade purple and gold star quilt with a butterfly and botanical print"><figcaption>Purple &amp; gold stars</figcaption></figure>
+        <figure><img loading="lazy" src="https://assets.macaly-user-data.dev/bf0d44klv6yvg8q5p49n750r/jnqttk7ll5mtpqml1iurrffc/arlzB2HZVzbERFXqzoMOh/teal-NMXWCZnz.jpg" alt="Handmade teal, brown and black quilt with geometric blocks and floral quilting"><figcaption>Teal &amp; brown geometry</figcaption></figure>
+        <figure><img loading="lazy" src="https://assets.macaly-user-data.dev/bf0d44klv6yvg8q5p49n750r/jnqttk7ll5mtpqml1iurrffc/LiNnU1t_eZfsw9FxBVaec/patriotic-5EkAmIxH.jpg" alt="Smiling man holding a patriotic quilt with star patterns and an American flag design"><figcaption>Stars &amp; stripes throw</figcaption></figure>
+        <figure><img loading="lazy" src="https://assets.macaly-user-data.dev/bf0d44klv6yvg8q5p49n750r/jnqttk7ll5mtpqml1iurrffc/kzvJkyCMiXDv34oNXKWFj/military-uw8ciaxH.jpg" alt="Man holding a patriotic military themed quilt with camouflage fabric and a soldier silhouette"><figcaption>Veteran tribute quilt</figcaption></figure>
+        <figure><img loading="lazy" src="https://assets.macaly-user-data.dev/bf0d44klv6yvg8q5p49n750r/jnqttk7ll5mtpqml1iurrffc/rO0R5-XF7SK4hm7VS8rmi/halloween-ujpuRu9U.jpg" alt="Orange, black and cream Halloween quilt with pumpkins, a witch hat, a cat and bats"><figcaption>Halloween sampler</figcaption></figure>
+        <figure><img loading="lazy" src="https://assets.macaly-user-data.dev/bf0d44klv6yvg8q5p49n750r/jnqttk7ll5mtpqml1iurrffc/oPttQEUn48zv9Lx3p9byd/princess-IE6jFbSn.jpg" alt="Young girl standing in front of a handmade pink, blue and princess themed quilt"><figcaption>A princess quilt</figcaption></figure>
+        <figure><img loading="lazy" src="https://assets.macaly-user-data.dev/bf0d44klv6yvg8q5p49n750r/jnqttk7ll5mtpqml1iurrffc/G1B3FRVE902CJcPFBHtBM/christmas-5uLfyANP.jpg" alt="Patchwork Christmas tree quilt with colorful holiday fabric blocks on a snowflake background"><figcaption>Christmas tree quilt</figcaption></figure>
+        <figure><img loading="lazy" src="https://assets.macaly-user-data.dev/bf0d44klv6yvg8q5p49n750r/jnqttk7ll5mtpqml1iurrffc/cE1Prc4vl8V7os6di_aIM/detail-aSUzcA8c.jpg" alt="Close-up of a colorful patchwork quilt with floral, polka dot and geometric fabrics"><figcaption>Every detail matters</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="eyebrow">Let&rsquo;s make something</div>
+      <h2>Tell us about the quilt you have in mind</h2>
+      <p>Whether it is a quilt top that needs longarm finishing, a stack of shirts waiting to become a memory quilt, or a question about the Block of the Month, Angelia answers every message personally.</p>
+      <p>Studio drop-offs and pickups are by appointment only. Mail-in quilting is welcome, and the exact studio address and handoff instructions are sent as soon as your booking is confirmed.</p>
+      <div class="ctas">
+        <a class="btn solid" href="mailto:aupchurch@quiltyascharged.studio?subject=Quilt%20inquiry">Email the studio</a>
+        <a class="btn line" href="#contact">Request a quote</a>
+      </div>
+      <div class="info">
+        <div><b>EMAIL</b><a href="mailto:aupchurch@quiltyascharged.studio">aupchurch@quiltyascharged.studio</a></div>
+        <div><b>PHONE</b><a href="tel:+18126705018">(812) 670-5018</a></div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="foot"><div class="wrap">
+    <div><b>Quilty As Charged</b><br>Heritage Quilting Studio<br>Jefferson County, Indiana &middot; Near Madison &amp; Hanover</div>
+    <div>(812) 670-5018<br>aupchurch@quiltyascharged.studio<br>Drop-offs and pickups by appointment only.</div>
+    <div>&copy; 2026 Quilty As Charged, LLC. All rights reserved.<br>Made by hand in Madison, Indiana.</div>
+  </div></footer>
+</div>
+
+</body></html>
