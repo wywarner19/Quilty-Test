@@ -1,4 +1,4 @@
-:root{--ink:#18283e;--ink-soft:#4a5260;--gold:#a8782e;--linen:#f8f4ed;--linen-deep:#ece5d8;--paper:#fffdf8;--clay:#a8553f;--line:rgba(24,40,62,.16)}
+:root{--ink:#234e68;--ink-soft:#4b5b66;--gold:#b5801f;--gold-bright:#d9a441;--sage:#7d9b76;--linen:#f8f4ed;--linen-deep:#ece5d8;--paper:#fffdf8;--clay:#bd5a3d;--line:rgba(35,78,104,.18)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:'Karla',system-ui,sans-serif;font-size:18px;line-height:1.65;color:var(--ink);background:var(--linen)}
 h1,h2,h3{font-family:'Gloock',Georgia,serif;font-weight:400;line-height:1.1;margin:0;color:var(--ink)}
@@ -132,3 +132,13 @@ ol.steps b{display:block;font-family:'Gloock',serif;font-weight:400;font-size:19
 form.f select{appearance:auto}
 @media(max-width:900px){.tile-grid.four{grid-template-columns:1fr 1fr}ol.steps{grid-template-columns:1fr}.calc{grid-template-columns:1fr}}
 @media(max-width:560px){.tile-grid.four{grid-template-columns:1fr}}
+
+.top{background:linear-gradient(90deg,#234e68 0 20%,#d96a4b 20% 40%,#d9a441 40% 60%,#7d9b76 60% 80%,#234e68 80%) top/100% 6px no-repeat,var(--linen)}
+.brand b,.brand small{white-space:nowrap}
+.brand .logo{height:56px;width:auto;mix-blend-mode:multiply}
+.brand small{letter-spacing:.14em}
+.hero .btn.light,.btn.light{background:#fff7e6}
+.badge,.notice{--x:0}.badge{background:var(--clay)}
+.notice{border-bottom-color:var(--gold-bright)}
+.frame{border-color:var(--gold-bright)}
+.cta{border-top:6px solid var(--sage)}
