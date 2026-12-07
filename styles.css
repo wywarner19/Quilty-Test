@@ -162,3 +162,10 @@ form.f select{appearance:auto}
 .gallery button:hover:after,.gallery button:focus-visible:after{opacity:1;transform:none}
 .lb figure{margin:0;display:flex;flex-direction:column;align-items:center;max-width:94vw}
 .lb figcaption{color:#fff;margin-top:12px;font-size:16px;text-align:center}
+.seg label{position:relative}
+@media(max-width:560px){
+ .brand{gap:8px}.brand .logo{height:44px!important}.brand b{font-size:19px}.brand small{font-size:8.5px;letter-spacing:.08em}
+ .menu-btn{padding:8px 10px;font-size:11px}.top .wrap{flex-wrap:nowrap;gap:10px}.top nav{position:absolute;left:0;right:0;top:100%;background:var(--linen);padding:10px 24px 18px;border-bottom:1px solid var(--line);flex-direction:column;box-shadow:0 12px 20px rgba(0,0,0,.08)}
+ table.price th,table.price td{padding:12px 10px;font-size:15px}table.price td.amt{font-size:17px;white-space:normal}
+ .calc{padding:20px}.pop .box{padding:36px 22px 28px}
+}
