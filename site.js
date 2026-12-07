@@ -3,7 +3,7 @@
   if(b)b.addEventListener('click',function(){n.classList.toggle('open')});
   var lb=document.querySelector('.lb');
   if(lb){var im=lb.querySelector('img');
-    document.querySelectorAll('.gallery button').forEach(function(x){x.addEventListener('click',function(){im.src=x.dataset.full;im.alt=x.querySelector('img').alt;lb.classList.add('on')})});
+    document.querySelectorAll('.gallery button').forEach(function(x){x.addEventListener('click',function(){im.src=x.dataset.full;im.alt=x.querySelector('img').alt;lb.querySelector('figcaption').innerHTML=x.dataset.cap;lb.classList.add('on')})});
     lb.addEventListener('click',function(){lb.classList.remove('on')});
     document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});}
   var pop=document.getElementById('pop');

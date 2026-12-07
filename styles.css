@@ -78,7 +78,7 @@ table.price td.amt{font-family:'Gloock',serif;font-size:22px;color:var(--clay);w
 .gallery button{display:block;width:100%;padding:0;border:0;background:none;margin:0 0 16px;cursor:zoom-in;break-inside:avoid}
 .gallery img{width:100%;height:auto;background:var(--linen-deep)}
 .lb{position:fixed;inset:0;background:rgba(10,18,30,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:24px}
-.lb.on{display:flex}.lb img{max-height:90vh;max-width:92vw;object-fit:contain}
+.lb.on{display:flex}.lb img{max-height:82vh;max-width:92vw;object-fit:contain}
 .lb button{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer}
 /* forms */
 form.f{display:grid;gap:18px;max-width:640px}
@@ -156,3 +156,9 @@ form.f select{appearance:auto}
 .pop h2{font-size:clamp(36px,6vw,52px);margin:10px 0 12px}
 .pop p{color:var(--ink-soft);margin:0 0 22px}
 .pop .x{position:absolute;top:8px;right:14px;background:none;border:0;font-size:30px;line-height:1;cursor:pointer;color:var(--ink)}
+
+.gallery button{position:relative;overflow:hidden}
+.gallery button:after{content:attr(data-cap);position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(transparent,rgba(24,50,70,.88));color:#fff;font:500 14px/1.35 'Karla',sans-serif;text-align:left;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s;pointer-events:none}
+.gallery button:hover:after,.gallery button:focus-visible:after{opacity:1;transform:none}
+.lb figure{margin:0;display:flex;flex-direction:column;align-items:center;max-width:94vw}
+.lb figcaption{color:#fff;margin-top:12px;font-size:16px;text-align:center}
