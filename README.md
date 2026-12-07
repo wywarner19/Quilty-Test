@@ -1,5 +1,8 @@
 # Quilty As Charged - test site
 
-Static preview of the home page before moving to Squarespace.
-Preview: Settings > Pages > Deploy from branch `main` / root.
-Seven gallery photos still load from Macaly's preview links; add originals to `images/` and update the `src` paths.
+Multi-page static preview before moving to Squarespace.
+Pages: index, our-quilts, longarm-services, block-of-the-month, memorial-keepsakes, our-story, contact.
+
+- Gallery and tile photos load from the live Squarespace image servers. Add originals to `images/` and update the paths to keep the site independent.
+- The contact form opens the visitor's email app (static hosting cannot receive form posts).
+- Prices, the Dec 27, 2026 reservation deadline and the Jan 9, 2027 pickup date come from the live site; update them when they change.
