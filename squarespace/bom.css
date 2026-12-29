@@ -1,4 +1,4 @@
-#page .page-section:first-of-type .fe-block:has(.image-block){aspect-ratio:1/1}
+#page .page-section:first-of-type .fe-block:has(.image-block){aspect-ratio:967/1190}
 #page .page-section:first-of-type .fe-block .image-block img{object-fit:contain!important}
 #page .page-section:nth-of-type(4) .fe-block:nth-of-type(2) .sqs-html-content{columns:2 240px;column-gap:40px}
 #page .page-section:nth-of-type(4) .fe-block:nth-of-type(2) p{break-inside:avoid}
