@@ -21,8 +21,12 @@
 /* Accessibility: keyboard focus ring that shows on light and dark, readable "(required)" text, easier-to-tap links */
 #siteWrapper#siteWrapper#siteWrapper :is(a,button,input,select,textarea,[tabindex]):focus-visible{outline:3px solid #234e68!important;outline-offset:2px!important;box-shadow:0 0 0 8px #fffdf8!important}
 #page#page#page .form-block .description{color:#4a5663!important;opacity:1!important}
-#page#page#page .sqs-html-content a,#footer-sections#footer-sections a{display:inline-block;padding-top:3px;padding-bottom:3px}
+#page#page#page .sqs-html-content a,#footer-sections#footer-sections a{display:inline-block;max-width:100%;overflow-wrap:anywhere;padding-top:3px;padding-bottom:3px}
 /* Card and question titles are Heading 3, styled the same as the old Heading 4 */
 body:not(.sqs-edit-mode-active) #page#page h3{font-size:23px!important;margin:22px 0 6px!important}
 body:not(.sqs-edit-mode-active) #page#page h3:first-child{margin-top:0!important}
 body:not(.sqs-edit-mode-active) #page#page h3:only-child{font-size:25px!important;margin:0!important}
+/* Small text raised to 15px: buttons, labels above headings, Home card links */
+body:not(.sqs-edit-mode-active) #page#page :is(.sqs-block-button-element,.form-block button[type=submit]){font-size:15px!important;letter-spacing:.1em!important}
+body:not(.sqs-edit-mode-active) #page#page :is(p:has(+h1),p:has(+h2)){font-size:15px!important;letter-spacing:.14em!important}
+body.homepage:not(.sqs-edit-mode-active) #page#page .page-section:nth-of-type(2) .fe-block a{font-size:15px!important;letter-spacing:.08em!important}
