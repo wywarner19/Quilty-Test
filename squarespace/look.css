@@ -59,6 +59,14 @@ body,#siteWrapper,#page{background:var(--ql)!important}
 #header .header-announcement-bar-wrapper{padding-top:10px!important;padding-bottom:10px!important}
 #footer-sections .page-section{background:#183a4f!important}
 #footer-sections :is(p,a,h1,h2,h3,h4){color:#dfe5e6!important;font-family:Karla,sans-serif!important}
+#header{position:relative!important;top:0!important}
+#page .sqs-block-button-container{display:block!important;text-align:left!important}
+#page .sqs-block-button-element{display:inline-block!important;max-width:100%}
+#footer-sections .page-section :is(.section-background,.section-border){background:#183a4f!important}
+#footer-sections .content-wrapper{padding:34px 24px!important;min-height:0!important}
+#footer-sections .fluid-engine{display:block!important}
+#footer-sections .fe-block{height:auto!important;text-align:center}
+#footer-sections p{text-align:center!important;font-size:15px!important;margin:0!important}
 @media(max-width:900px){
 #page .fluid-engine{grid-template-columns:minmax(0,1fr)!important;gap:16px!important;padding-top:44px!important;padding-bottom:44px!important}
 #page .page-section:first-of-type .fluid-engine:has(.image-block){grid-template-columns:minmax(0,1fr)!important;grid-template-rows:none!important;gap:0!important;padding-top:36px!important;padding-bottom:40px!important}

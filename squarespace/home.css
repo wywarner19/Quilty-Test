@@ -1,5 +1,6 @@
 /* home only */
 #page .page-section:nth-of-type(n){background:var(--ql)!important}
+#page .page-section:nth-of-type(3):not(:first-of-type){background:var(--ql)!important}
 #page .page-section:nth-of-type(4),#page .page-section:nth-of-type(5){background:var(--qd)!important}
 #page .page-section:nth-of-type(1),#page .page-section:nth-of-type(6){background:var(--qn)!important}
 #page .page-section:nth-of-type(1) h1{color:#fff!important}
