@@ -69,6 +69,9 @@ body,#siteWrapper,#page{background:var(--ql)!important}
 #footer-sections p{text-align:center!important;font-size:15px!important;margin:0!important}
 #page h1+p{margin-top:16px!important}
 #page .page-section:first-of-type+.gallery-section .gallery-grid{padding-top:36px!important}
+@media(max-width:1299px){
+#header .header-display-desktop .header-nav-item a{font-size:11px!important;letter-spacing:.03em!important}
+}
 @media(max-width:900px){
 #page .fluid-engine{grid-template-columns:minmax(0,1fr)!important;gap:16px!important;padding-top:44px!important;padding-bottom:44px!important}
 #page .page-section:first-of-type .fluid-engine:has(.image-block){grid-template-columns:minmax(0,1fr)!important;grid-template-rows:none!important;gap:0!important;padding-top:36px!important;padding-bottom:40px!important}

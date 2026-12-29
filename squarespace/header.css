@@ -1,0 +1,14 @@
+/* Keep the top menu on one row. 800-1059px wide: menu button. 1060-1299px: slightly smaller links. */
+#header .header-display-desktop .header-nav-list{flex-wrap:nowrap!important}
+#header .header-display-desktop .header-nav-item a{white-space:nowrap}
+@media (min-width:800px) and (max-width:1059px){
+.header--menu-open .header-menu{visibility:visible!important;opacity:1!important}
+#header .header-display-desktop .header-nav{display:none!important}
+#header .header-display-desktop .header-burger{display:flex!important}
+#header .header-title-logo img{max-height:68px!important}
+}
+@media (min-width:1060px) and (max-width:1299px){
+#header .header-display-desktop .header-nav-item a{font-size:13px!important}
+#header .header-display-desktop .header-nav-item:not(:first-child){margin-left:12px!important}
+#header .header-title-logo img{max-height:68px!important}
+}
