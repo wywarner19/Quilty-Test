@@ -67,6 +67,8 @@ body,#siteWrapper,#page{background:var(--ql)!important}
 #footer-sections .fluid-engine{display:block!important}
 #footer-sections .fe-block{height:auto!important;text-align:center}
 #footer-sections p{text-align:center!important;font-size:15px!important;margin:0!important}
+#page h1+p{margin-top:16px!important}
+#page .page-section:first-of-type+.gallery-section .gallery-grid{padding-top:36px!important}
 @media(max-width:900px){
 #page .fluid-engine{grid-template-columns:minmax(0,1fr)!important;gap:16px!important;padding-top:44px!important;padding-bottom:44px!important}
 #page .page-section:first-of-type .fluid-engine:has(.image-block){grid-template-columns:minmax(0,1fr)!important;grid-template-rows:none!important;gap:0!important;padding-top:36px!important;padding-bottom:40px!important}
@@ -74,4 +76,5 @@ body,#siteWrapper,#page{background:var(--ql)!important}
 #page .page-section:first-of-type .fluid-engine:has(.image-block)>.fe-block:nth-of-type(4){order:9;margin-top:28px!important}
 #page .page-section:first-of-type .fluid-engine:has(.image-block)>.fe-block:nth-of-type(5){margin-top:12px!important}
 #page .page-section:has(.form-block) .fluid-engine{grid-template-columns:minmax(0,1fr)!important}
+#page .page-section:has(.form-block) .fe-block:has(.image-block){aspect-ratio:4/3}
 }
