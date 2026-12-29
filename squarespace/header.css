@@ -1,3 +1,4 @@
+/* Paste into Custom CSS. Squarespace rejects nested :is(:has()); one syntax error turns off this whole file. */
 /* Top menu stays on one row. Under 1100px wide: menu button. Text gets bigger as the window gets wider. */
 #header .header-display-desktop .header-nav-list{flex-wrap:nowrap!important}
 #header#header#header .header-display-desktop .header-nav-item a{white-space:nowrap;font-size:17px!important;letter-spacing:.05em!important}
@@ -27,6 +28,6 @@ body:not(.sqs-edit-mode-active) #page#page h3{font-size:23px!important;margin:22
 body:not(.sqs-edit-mode-active) #page#page h3:first-child{margin-top:0!important}
 body:not(.sqs-edit-mode-active) #page#page h3:only-child{font-size:25px!important;margin:0!important}
 /* Small text raised to 15px: buttons, labels above headings, Home card links */
-body:not(.sqs-edit-mode-active) #page#page :is(.sqs-block-button-element,.form-block button[type=submit]){font-size:15px!important;letter-spacing:.1em!important}
-body:not(.sqs-edit-mode-active) #page#page :is(p:has(+h1),p:has(+h2)){font-size:15px!important;letter-spacing:.14em!important}
+body:not(.sqs-edit-mode-active) #page#page .sqs-block-button-element,body:not(.sqs-edit-mode-active) #page#page .form-block button[type=submit]{font-size:15px!important;letter-spacing:.1em!important}
+body:not(.sqs-edit-mode-active) #page#page p:has(+h1),body:not(.sqs-edit-mode-active) #page#page p:has(+h2){font-size:15px!important;letter-spacing:.14em!important}
 body.homepage:not(.sqs-edit-mode-active) #page#page .page-section:nth-of-type(2) .fe-block a{font-size:15px!important;letter-spacing:.08em!important}
